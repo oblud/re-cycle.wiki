@@ -8,7 +8,7 @@ Nowadays, we are buying different products. Milk in tetra packs, yogurts in pots
 
 By buying product, you are given warranty period. In food industry it means "best before", in laptop industry it means guarantee for product to be working "properly". 
 
-However, what happens with product after warranty period ? Sooner or later, it brakes and is thrown away. Despite the fact you would like to behave environmentally, there is only limited way of recycling all gadget you spent your money on.
+However, what happens with product after warranty period ? Sooner or later, it brakes and is thrown away. Despite the fact you would like to behave environmentally, there is only limited way of recycling all gadgets you spent your money on. Instructions are missing, or different for similar web pages over the Internet. 
 
 # My Proposal
 
