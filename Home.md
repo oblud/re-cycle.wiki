@@ -1,10 +1,14 @@
 Welcome to the re-cycle wiki!
 
 # Goal
-The idea of this project is to solve weak recycling approach. By employing OOP (Object Oriented Principles) this solution gives customers and sellers better control over product's last days.
+The idea of this project is to solve weak recycling approach. By employing OOP (Object Oriented Principles) this solution gives customers and sellers better recipe over product's last day.
 
-# Actual State in Recycling Industry
-Nowadays, we are buying different products. Milk in tetra packs, yogurts in pots with aluminium cover, coffee packed in glass and plastic cover, smartphone full of precious metal, dog food in cans, tooth paste, batteries, kitchen robots etc. 
+# Actual State of Product LifeCycle 
+Nowadays, we are buying different products. Milk in tetra packs, yogurts in pots with aluminium cover, coffee packed in glass and plastic cover, smartphone full of precious metal, dog food in cans, tooth paste, batteries, kitchen robots, CDs, flash memories etc.
+
+By buying product, you are given warranty period. In food industry it means "best before", in laptop industry it means guarantee for product to be working "properly". 
+
+However, what happens with product after warranty period ? Sooner or later, it brakes and is thrown away. Despite the fact you would like to behave environmentally, there is only limited way of recycling all gadget you spent your money on.
 
 # My Proposal
 
