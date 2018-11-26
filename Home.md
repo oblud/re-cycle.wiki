@@ -9,5 +9,6 @@ Nowadays, we are buying different products. Milk in tetra packs, yogurts in pots
 By buying a product, you are given warranty period. In food industry it means "best before", in laptop industry it means guarantee for product to be working "properly". Instructions are missing, or different for similar web pages over the Internet. 
 
 # My Proposal
-I would like to propose tool for let customers know detailed recycling description of products they are about to buy, or they have already bought.
-# Pros & Cons
+I would like to propose tool to  let customers know detailed recycling description of products they are about to buy, or they have already bought. For business plan, you provide additional service for buyers, supporting your products end of life. 
+
+# OOP Analyse 
